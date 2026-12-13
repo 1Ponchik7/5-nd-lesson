@@ -16,7 +16,7 @@
 
 ## Запуск
 
-    fastapi dev main.p
+    fastapi dev Fastapi.py
 
 Сервер: http://127.0.0.1:8000
 Документация: http://127.0.0.1:8000/docs и http://127.0.0.1:8000/redoc
